@@ -1,3 +1,4 @@
-# AirdropLogin – bản phát hành
+# AirdropLogin – releases
 
-Repo chứa bộ cài và file tự cập nhật (latest.yml, latest.yml.sig) của AirdropLogin. Tải bản mới nhất ở mục Releases.
+This repository hosts the installers and auto-update files (latest.yml, latest.yml.sig) of AirdropLogin.
+Download the latest version from **Releases**. Installed apps update themselves automatically.
