@@ -1,5 +1,29 @@
 {
   "name": "Chợ AirdropLogin",
-  "items": [],
-  "updatedAt": 1796451182811
+  "items": [
+    {
+      "id": "rabby-create-a-new-wallet-save-the-12-wo--x9z1",
+      "createdDate": 1796451764453,
+      "title": "Rabby - Create a new wallet + save the 12-word seed phrase (EVM/SOL/BTC/SUI)",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "Tạo ví Rabby mới cho profile, lưu 12 từ và địa chỉ ví vào bảng tính.\n\n📋 Cần chuẩn bị\n• Profile có Rabby mới cài, chưa có ví\n• Bảng tính chọn ở Cấu hình Flow › Sheet\n\n✅ Kết quả\n• 12 từ (seed) của ví mới\n• Ví EVM — dùng chung Ethereum, BNB, Arbitrum, Base…\n• Ví Solana, BTC (SegWit + Taproot), Sui — tính từ 12 từ\n\n⚠ Lưu ý\n• Profile đã có ví hoặc bảng đã có 12 từ → dừng, không tạo đè\n• Nhập 12 từ vào Phantom / ví BTC / Sui Wallet ra đúng địa chỉ trong bảng",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "wallet"
+      ],
+      "releaseDate": 1796451764453,
+      "workflowIds": [
+        "QlIinEcChZWoShTR"
+      ],
+      "flows": 1,
+      "nodes": 43,
+      "sheets": [
+        "Wallet-test"
+      ],
+      "urlDownload": "flows/rabby-create-a-new-wallet-save-the-12-wo--x9z1.airdroplogin"
+    }
+  ],
+  "updatedAt": 1796451764455
 }
