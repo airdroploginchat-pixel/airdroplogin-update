@@ -119,7 +119,57 @@
         }
       },
       "cover": "images/rabby-import-wallet-from-12-words-evm-bt-sd7gz.jpg"
+    },
+    {
+      "id": "discord-login-by-token-or-by-email-passw-qx4m9",
+      "createdDate": 1796468895758,
+      "title": "Discord - Login by token, or by email + password + 2FA (export token)",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "Logs in to Discord for each profile. If the sheet has a token, it logs in with the token; otherwise it logs in with email + password (+ 2FA) using a real keyboard, then saves the account token back to the sheet.\n\n📋 You need\n• A sheet with one row per profile: Name or ID\n• Either a Token, OR Mail + Pass (+ a 2FA secret if the account has 2FA)\n• One proxy per profile\n\n✅ Result\n• The profile ends up logged in to Discord\n• Token column: the account token (filled in for Mail + Pass logins too)\n• Cookie column: all discord.com cookies on one line (name=value; …)\n• Status: \"OK: logged in @name\" or \"ERROR: reason\"\n\n⚠ Notes\n• Token login needs no password and is the most reliable\n• Captcha → solve it by hand in the browser within 3 minutes, the flow then continues by itself\n• Keep the sheet private: a token logs in without a password",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "social"
+      ],
+      "releaseDate": 1796468895758,
+      "workflowIds": [
+        "aIl0rO8dcLWjTitM"
+      ],
+      "flows": 1,
+      "nodes": 53,
+      "sheets": [
+        "DiscordToken-test"
+      ],
+      "urlDownload": "flows/discord-login-by-token-or-by-email-passw-qx4m9.airdroplogin",
+      "i18n": {
+        "vi": {
+          "title": "Discord - Đăng nhập bằng token, hoặc email + mật khẩu + 2FA (xuất token)",
+          "description": "Đăng nhập Discord cho từng profile. Bảng có token thì đăng nhập bằng token; không có thì đăng nhập bằng email + mật khẩu (+ 2FA) bằng bàn phím thật, rồi ghi token tài khoản vào bảng.\n\n📋 Cần có\n• Bảng mỗi profile 1 dòng: Name hoặc ID\n• Có Token, HOẶC Mail + Pass (+ mã bí mật 2FA nếu acc bật 2FA)\n• Mỗi profile 1 proxy\n\n✅ Kết quả\n• Profile được đăng nhập vào Discord\n• Cột Token: token tài khoản (login bằng Mail + Pass cũng được ghi)\n• Cột Cookie: toàn bộ cookie discord.com trên 1 dòng (name=value; …)\n• Status: \"OK: logged in @tên\" hoặc \"ERROR: lý do\"\n\n⚠ Lưu ý\n• Login bằng token không cần mật khẩu và ổn định nhất\n• Gặp captcha → giải tay trong trình duyệt trong 3 phút, flow tự chạy tiếp\n• Giữ bảng bí mật: có token là đăng nhập được không cần mật khẩu"
+        },
+        "fil": {
+          "title": "Discord - Mag-login gamit ang token, o email + password + 2FA (i-export ang token)",
+          "description": "Nagla-login sa Discord bawat profile. Kung may token ang sheet, gagamitin ang token; kung wala, mag-login gamit ang email + password (+ 2FA) sa totoong keyboard, saka sine-save ang token ng account sa sheet.\n\n📋 Kailangan mo\n• Sheet na may isang row bawat profile: Name o ID\n• May Token, O Mail + Pass (+ 2FA secret kung may 2FA ang account)\n• Isang proxy bawat profile\n\n✅ Resulta\n• Naka-login na ang profile sa Discord\n• Column na Token: ang token ng account (nila-lagay din para sa Mail + Pass login)\n• Column na Cookie: lahat ng cookies ng discord.com sa isang linya (name=value; …)\n• Status: \"OK: logged in @name\" o \"ERROR: dahilan\"\n\n⚠ Paalala\n• Hindi nangangailangan ng password ang token login at ito ang pinaka-maaasahan\n• Captcha → sagutan ito nang manu-mano sa browser sa loob ng 3 minuto, saka magpapatuloy ang flow\n• Itago ang sheet: nakakapag-login ang token nang walang password"
+        },
+        "id": {
+          "title": "Discord - Login dengan token, atau email + kata sandi + 2FA (ekspor token)",
+          "description": "Login ke Discord untuk setiap profil. Jika sheet punya token, login dengan token; jika tidak, login dengan email + kata sandi (+ 2FA) memakai keyboard asli, lalu menyimpan token akun kembali ke sheet.\n\n📋 Yang dibutuhkan\n• Sheet dengan satu baris per profil: Name atau ID\n• Ada Token, ATAU Mail + Pass (+ secret 2FA jika akun pakai 2FA)\n• Satu proxy per profil\n\n✅ Hasil\n• Profil berakhir dalam keadaan login ke Discord\n• Kolom Token: token akun (diisi juga untuk login Mail + Pass)\n• Kolom Cookie: semua cookie discord.com dalam satu baris (name=value; …)\n• Status: \"OK: logged in @nama\" atau \"ERROR: alasan\"\n\n⚠ Catatan\n• Login token tidak perlu kata sandi dan paling andal\n• Captcha → selesaikan manual di browser dalam 3 menit, flow lalu lanjut sendiri\n• Rahasiakan sheet: token bisa login tanpa kata sandi"
+        },
+        "zh": {
+          "title": "Discord - 用 token 登录，或邮箱 + 密码 + 2FA（导出 token）",
+          "description": "为每个配置文件登录 Discord。表格里有 token 就用 token 登录；没有就用真实键盘输入邮箱 + 密码（+ 2FA）登录，然后把账号 token 写回表格。\n\n📋 你需要\n• 表格每个配置文件一行：Name 或 ID\n• 有 Token，或者 Mail + Pass（账号有 2FA 则加上 2FA 密钥）\n• 每个配置文件一个代理\n\n✅ 结果\n• 配置文件最终登录到 Discord\n• Token 列：账号 token（邮箱 + 密码登录也会写入）\n• Cookie 列：所有 discord.com cookie 写成一行（name=value; …）\n• Status：\"OK: logged in @名字\" 或 \"ERROR: 原因\"\n\n⚠ 注意\n• token 登录无需密码，最稳定\n• 出现验证码 → 3 分钟内在浏览器里手动完成，flow 会自动继续\n• 表格请保密：token 无需密码即可登录"
+        },
+        "ja": {
+          "title": "Discord - トークン、またはメール + パスワード + 2FA でログイン（トークン書き出し）",
+          "description": "プロファイルごとに Discord へログインします。シートにトークンがあればトークンでログイン、なければメール + パスワード（+ 2FA）を本物のキーボードで入力してログインし、アカウントのトークンをシートに保存します。\n\n📋 必要なもの\n• プロファイルごとに 1 行のシート：Name または ID\n• Token、またはメール + パスワード（2FA ありなら 2FA シークレットも）\n• プロファイルごとに 1 つのプロキシ\n\n✅ 結果\n• プロファイルが Discord にログインした状態になる\n• Token 列：アカウントのトークン（メール + パスワードのログインでも記入）\n• Cookie 列：discord.com の Cookie をすべて 1 行で（name=value; …）\n• Status：「OK: logged in @名前」または「ERROR: 理由」\n\n⚠ 注意\n• トークンログインはパスワード不要で最も安定\n• キャプチャ → 3 分以内にブラウザで手動で解けば、flow が自動で続行\n• シートは非公開に：トークンはパスワードなしでログインできます"
+        },
+        "es": {
+          "title": "Discord - Iniciar sesión por token, o correo + contraseña + 2FA (exportar token)",
+          "description": "Inicia sesión en Discord para cada perfil. Si la hoja tiene un token, entra con el token; si no, entra con correo + contraseña (+ 2FA) con un teclado real y guarda el token de la cuenta en la hoja.\n\n📋 Necesitas\n• Una hoja con una fila por perfil: Name o ID\n• Un Token, O Mail + Pass (+ una clave 2FA si la cuenta usa 2FA)\n• Un proxy por perfil\n\n✅ Resultado\n• El perfil queda con la sesión iniciada en Discord\n• Columna Token: el token de la cuenta (también se rellena en accesos con Mail + Pass)\n• Columna Cookie: todas las cookies de discord.com en una línea (name=value; …)\n• Status: \"OK: logged in @nombre\" o \"ERROR: motivo\"\n\n⚠ Notas\n• El acceso por token no necesita contraseña y es el más fiable\n• Captcha → resuélvelo a mano en el navegador en 3 minutos y el flow sigue solo\n• Mantén la hoja privada: un token inicia sesión sin contraseña"
+        }
+      },
+      "cover": "images/discord-login-by-token-or-by-email-passw-qx4m9.png"
     }
   ],
-  "updatedAt": 1796465536063
+  "updatedAt": 1796468895761
 }
