@@ -169,7 +169,57 @@
         }
       },
       "cover": "images/discord-login-by-token-or-by-email-passw-qx4m9.png"
+    },
+    {
+      "id": "gmail-login-with-email-password-recovery-zjs6n",
+      "createdDate": 1796469866129,
+      "title": "Gmail - Login with email + password (+ recovery email / 2FA), export cookies",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "Logs in to Google (Gmail / Google Workspace) for each profile with a real mouse and keyboard, then saves the google.com cookies to your sheet.\n\n📋 You need\n• A sheet with one row per profile: Name or ID\n• Mail + Pass for each account\n• Mail2 (recovery email) and / or 2FA secret, if Google asks for them\n• One proxy per profile\n\n✅ Result\n• The profile stays logged in to Google\n• Cookie column: all google.com cookies on one line (name=value; …)\n• Status: \"OK: logged in …\" or \"ERROR: reason\"\n\n⚠ Notes\n• Captcha → solve it by hand in the browser within 3 minutes, the flow then continues by itself\n• Phone / device verification → log in by hand once\n• Keep the sheet private: cookies log in without a password",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "social"
+      ],
+      "releaseDate": 1796469866129,
+      "workflowIds": [
+        "1HqqZhfsREEdnaq8"
+      ],
+      "flows": 1,
+      "nodes": 49,
+      "sheets": [
+        "Gmail-test"
+      ],
+      "urlDownload": "flows/gmail-login-with-email-password-recovery-zjs6n.airdroplogin",
+      "i18n": {
+        "vi": {
+          "title": "Gmail - Đăng nhập bằng email + mật khẩu (+ email khôi phục / 2FA), xuất cookie",
+          "description": "Đăng nhập Google (Gmail / Google Workspace) cho từng profile bằng chuột và phím thật, rồi ghi cookie google.com vào bảng tính.\n\n📋 Cần có\n• Bảng mỗi profile 1 dòng: Name hoặc ID\n• Mail + Pass của mỗi acc\n• Mail2 (email khôi phục) và / hoặc mã bí mật 2FA, nếu Google hỏi\n• Mỗi profile 1 proxy\n\n✅ Kết quả\n• Profile giữ đăng nhập Google\n• Cột Cookie: toàn bộ cookie google.com trên 1 dòng (name=value; …)\n• Status: \"OK: logged in …\" hoặc \"ERROR: lý do\"\n\n⚠ Lưu ý\n• Gặp captcha → giải tay trong trình duyệt trong 3 phút, flow tự chạy tiếp\n• Google hỏi xác minh điện thoại / thiết bị → đăng nhập tay 1 lần\n• Giữ bảng bí mật: có cookie là đăng nhập được không cần mật khẩu"
+        },
+        "fil": {
+          "title": "Gmail - Mag-login gamit ang email + password (+ recovery email / 2FA), i-export ang cookies",
+          "description": "Nagla-login sa Google (Gmail / Google Workspace) bawat profile gamit ang totoong mouse at keyboard, saka sine-save ang google.com cookies sa sheet.\n\n📋 Kailangan\n• Sheet na may isang row bawat profile: Name o ID\n• Mail + Pass ng bawat account\n• Mail2 (recovery email) at / o 2FA secret, kung hihingin ng Google\n• Isang proxy bawat profile\n\n✅ Resulta\n• Naka-login sa Google ang profile\n• Column na Cookie: lahat ng google.com cookies sa isang linya (name=value; …)\n• Status: \"OK: logged in …\" o \"ERROR: dahilan\"\n\n⚠ Paalala\n• Captcha → sagutan nang manu-mano sa browser sa loob ng 3 minuto, saka magpapatuloy ang flow\n• Phone / device verification → mag-login nang manu-mano isang beses\n• Itago ang sheet: nakakapag-login ang cookies nang walang password"
+        },
+        "id": {
+          "title": "Gmail - Login dengan email + kata sandi (+ email pemulihan / 2FA), ekspor cookie",
+          "description": "Login ke Google (Gmail / Google Workspace) untuk setiap profil dengan mouse dan keyboard asli, lalu menyimpan cookie google.com ke sheet.\n\n📋 Yang dibutuhkan\n• Sheet dengan satu baris per profil: Name atau ID\n• Mail + Pass setiap akun\n• Mail2 (email pemulihan) dan / atau secret 2FA, jika diminta Google\n• Satu proxy per profil\n\n✅ Hasil\n• Profil tetap login ke Google\n• Kolom Cookie: semua cookie google.com dalam satu baris (name=value; …)\n• Status: \"OK: logged in …\" atau \"ERROR: alasan\"\n\n⚠ Catatan\n• Captcha → selesaikan manual di browser dalam 3 menit, flow lalu lanjut sendiri\n• Verifikasi ponsel / perangkat → login manual sekali\n• Rahasiakan sheet: cookie bisa login tanpa kata sandi"
+        },
+        "zh": {
+          "title": "Gmail - 用邮箱 + 密码登录（+ 辅助邮箱 / 2FA），导出 cookie",
+          "description": "用真实鼠标和键盘为每个配置文件登录 Google（Gmail / Google Workspace），然后把 google.com 的 cookie 保存到表格。\n\n📋 需要\n• 表格每个配置文件一行：Name 或 ID\n• 每个账号的 Mail + Pass\n• Mail2（辅助邮箱）和 / 或 2FA 密钥，Google 要求时使用\n• 每个配置文件一个代理\n\n✅ 结果\n• 配置文件保持登录 Google\n• Cookie 列：所有 google.com cookie 写成一行（name=value; …）\n• Status：\"OK: logged in …\" 或 \"ERROR: 原因\"\n\n⚠ 注意\n• 出现验证码 → 3 分钟内在浏览器里手动完成，flow 会自动继续\n• 要求手机 / 设备验证 → 手动登录一次\n• 表格请保密：cookie 无需密码即可登录"
+        },
+        "ja": {
+          "title": "Gmail - メール + パスワードでログイン（+ 再設定用メール / 2FA）、Cookie 書き出し",
+          "description": "本物のマウスとキーボードでプロファイルごとに Google（Gmail / Google Workspace）へログインし、google.com の Cookie をシートに保存します。\n\n📋 必要なもの\n• プロファイルごとに 1 行のシート：Name または ID\n• 各アカウントの Mail + Pass\n• Google に求められた場合は Mail2（再設定用メール）と / または 2FA シークレット\n• プロファイルごとに 1 つのプロキシ\n\n✅ 結果\n• プロファイルが Google にログインしたままになる\n• Cookie 列：google.com の Cookie をすべて 1 行で（name=value; …）\n• Status：\"OK: logged in …\" または \"ERROR: 理由\"\n\n⚠ 注意\n• キャプチャ → 3 分以内にブラウザで手動で解けば、flow が自動で続行\n• 電話 / 端末での確認 → 一度手動でログイン\n• シートは非公開に：Cookie があればパスワードなしでログインできます"
+        },
+        "es": {
+          "title": "Gmail - Iniciar sesión con correo + contraseña (+ correo de recuperación / 2FA), exportar cookies",
+          "description": "Inicia sesión en Google (Gmail / Google Workspace) en cada perfil con un ratón y teclado reales, y guarda las cookies de google.com en tu hoja.\n\n📋 Necesitas\n• Una hoja con una fila por perfil: Name o ID\n• Mail + Pass de cada cuenta\n• Mail2 (correo de recuperación) y / o clave 2FA, si Google los pide\n• Un proxy por perfil\n\n✅ Resultado\n• El perfil queda con la sesión de Google iniciada\n• Columna Cookie: todas las cookies de google.com en una línea (name=value; …)\n• Status: \"OK: logged in …\" o \"ERROR: motivo\"\n\n⚠ Notas\n• Captcha → resuélvelo a mano en el navegador en 3 minutos y el flow sigue solo\n• Verificación por teléfono / dispositivo → inicia sesión a mano una vez\n• Mantén la hoja privada: las cookies inician sesión sin contraseña"
+        }
+      },
+      "cover": "images/gmail-login-with-email-password-recovery-zjs6n.jpg"
     }
   ],
-  "updatedAt": 1796468895761
+  "updatedAt": 1796469866132
 }
