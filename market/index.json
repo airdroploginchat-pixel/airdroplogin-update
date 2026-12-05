@@ -69,7 +69,57 @@
       "urlDownload": "flows/x-twitter-login-with-without-2fa-export--ptmom.airdroplogin",
       "i18n": {},
       "cover": "images/x-twitter-login-with-without-2fa-export--ptmom.png"
+    },
+    {
+      "id": "rabby-import-wallet-from-12-words-evm-bt-sd7gz",
+      "createdDate": 1796465536058,
+      "title": "Rabby - Import wallet from 12 words + EVM/BTC/SOL/SUI/TRX addresses",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "Logs in to Rabby with an existing wallet: types its 12 words with a real keyboard, then saves the EVM, BTC, Solana, Sui and Tron addresses to your sheet.\n\n📋 You need\n• Profiles with Rabby installed and no wallet yet\n• A sheet with one row per profile: Name or ID, Seed phrase (12 words)\n• A Rabby password (at least 8 characters)\n\n✅ Result\n• The wallet is imported into Rabby (unlocked with your password)\n• EVM (all Rabby networks), BTC SegWit + Taproot, Solana, Sui, Tron addresses\n• Status: \"OK: wallet imported\" or \"ERROR: reason\"\n\n⚠ Notes\n• Rabby already has this wallet → only saves the addresses\n• Rabby has a different wallet → stops, nothing is overwritten\n• Keep the sheet private: the 12 words control the wallet",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "wallet"
+      ],
+      "releaseDate": 1796465536058,
+      "workflowIds": [
+        "JEagMgm5EonlFrEU"
+      ],
+      "flows": 1,
+      "nodes": 55,
+      "sheets": [
+        "rabby-input"
+      ],
+      "urlDownload": "flows/rabby-import-wallet-from-12-words-evm-bt-sd7gz.airdroplogin",
+      "i18n": {
+        "vi": {
+          "title": "Rabby - Nhập ví từ 12 từ + địa chỉ EVM/BTC/SOL/SUI/TRX",
+          "description": "Đăng nhập Rabby bằng ví có sẵn: gõ 12 từ bằng bàn phím thật, rồi ghi địa chỉ EVM, BTC, Solana, Sui, Tron vào bảng tính.\n\n📋 Cần có\n• Profile đã cài Rabby, chưa có ví\n• Bảng mỗi profile 1 dòng: Name hoặc ID, Seed phrase (12 từ)\n• Mật khẩu Rabby (từ 8 ký tự)\n\n✅ Kết quả\n• Ví được nhập vào Rabby (mở khoá bằng mật khẩu của bạn)\n• Địa chỉ EVM (mọi mạng Rabby), BTC SegWit + Taproot, Solana, Sui, Tron\n• Status: \"OK: wallet imported\" hoặc \"ERROR: lý do\"\n\n⚠ Lưu ý\n• Rabby đã có đúng ví này → chỉ ghi địa chỉ\n• Rabby có ví khác → dừng, không ghi đè\n• Giữ bảng bí mật: có 12 từ là lấy được ví"
+        },
+        "fil": {
+          "title": "Rabby - I-import ang wallet mula sa 12 salita + EVM/BTC/SOL/SUI/TRX address",
+          "description": "Nagla-login sa Rabby gamit ang dati nang wallet: tina-type ang 12 salita gamit ang totoong keyboard, saka sine-save ang EVM, BTC, Solana, Sui at Tron address sa iyong sheet.\n\n📋 Kailangan mo\n• Mga profile na may Rabby at wala pang wallet\n• Sheet na may isang row bawat profile: Name o ID, Seed phrase (12 salita)\n• Password ng Rabby (hindi bababa sa 8 character)\n\n✅ Resulta\n• Na-import ang wallet sa Rabby (bubuksan gamit ang iyong password)\n• EVM (lahat ng network ng Rabby), BTC SegWit + Taproot, Solana, Sui, Tron address\n• Status: \"OK: wallet imported\" o \"ERROR: dahilan\"\n\n⚠ Paalala\n• Nasa Rabby na ang wallet na ito → address lang ang sine-save\n• May ibang wallet ang Rabby → hihinto, walang papalitan\n• Itago ang sheet: kontrolado ng 12 salita ang wallet"
+        },
+        "id": {
+          "title": "Rabby - Impor dompet dari 12 kata + alamat EVM/BTC/SOL/SUI/TRX",
+          "description": "Login ke Rabby dengan dompet yang sudah ada: mengetik 12 katanya dengan keyboard asli, lalu menyimpan alamat EVM, BTC, Solana, Sui dan Tron ke sheet Anda.\n\n📋 Yang dibutuhkan\n• Profil dengan Rabby terpasang dan belum ada dompet\n• Sheet dengan satu baris per profil: Name atau ID, Seed phrase (12 kata)\n• Kata sandi Rabby (minimal 8 karakter)\n\n✅ Hasil\n• Dompet diimpor ke Rabby (dibuka dengan kata sandi Anda)\n• Alamat EVM (semua jaringan Rabby), BTC SegWit + Taproot, Solana, Sui, Tron\n• Status: \"OK: wallet imported\" atau \"ERROR: alasan\"\n\n⚠ Catatan\n• Rabby sudah punya dompet ini → hanya menyimpan alamat\n• Rabby punya dompet lain → berhenti, tidak ada yang ditimpa\n• Rahasiakan sheet: 12 kata menguasai dompet"
+        },
+        "zh": {
+          "title": "Rabby - 用 12 个助记词导入钱包 + EVM/BTC/SOL/SUI/TRX 地址",
+          "description": "用已有钱包登录 Rabby：用真实键盘输入 12 个助记词，然后把 EVM、BTC、Solana、Sui 和 Tron 地址保存到表格。\n\n📋 你需要\n• 已安装 Rabby 且还没有钱包的配置文件\n• 表格每个配置文件一行：Name 或 ID、Seed phrase（12 个词）\n• Rabby 密码（至少 8 个字符）\n\n✅ 结果\n• 钱包已导入 Rabby（用你的密码解锁）\n• EVM（Rabby 所有网络）、BTC SegWit + Taproot、Solana、Sui、Tron 地址\n• Status：\"OK: wallet imported\" 或 \"ERROR: 原因\"\n\n⚠ 注意\n• Rabby 已有此钱包 → 只保存地址\n• Rabby 有其他钱包 → 停止，不会覆盖\n• 表格请保密：12 个词即可控制钱包"
+        },
+        "ja": {
+          "title": "Rabby - 12 単語でウォレットをインポート + EVM/BTC/SOL/SUI/TRX アドレス",
+          "description": "既存のウォレットで Rabby にログインします：12 単語を本物のキーボードで入力し、EVM・BTC・Solana・Sui・Tron のアドレスをシートに保存します。\n\n📋 必要なもの\n• Rabby をインストール済みでウォレットがまだないプロファイル\n• プロファイルごとに 1 行のシート：Name または ID、Seed phrase（12 単語）\n• Rabby のパスワード（8 文字以上）\n\n✅ 結果\n• ウォレットが Rabby にインポートされる（パスワードでロック解除）\n• EVM（Rabby の全ネットワーク）、BTC SegWit + Taproot、Solana、Sui、Tron のアドレス\n• Status：「OK: wallet imported」または「ERROR: 理由」\n\n⚠ 注意\n• Rabby に同じウォレットがある → アドレスだけ保存\n• Rabby に別のウォレットがある → 停止、上書きしない\n• シートは非公開に：12 単語でウォレットを操作できます"
+        },
+        "es": {
+          "title": "Rabby - Importar cartera con 12 palabras + direcciones EVM/BTC/SOL/SUI/TRX",
+          "description": "Inicia sesión en Rabby con una cartera existente: escribe sus 12 palabras con un teclado real y guarda las direcciones EVM, BTC, Solana, Sui y Tron en tu hoja.\n\n📋 Necesitas\n• Perfiles con Rabby instalado y sin cartera\n• Una hoja con una fila por perfil: Name o ID, Seed phrase (12 palabras)\n• Una contraseña de Rabby (mínimo 8 caracteres)\n\n✅ Resultado\n• La cartera queda importada en Rabby (se abre con tu contraseña)\n• Direcciones EVM (todas las redes de Rabby), BTC SegWit + Taproot, Solana, Sui, Tron\n• Status: \"OK: wallet imported\" o \"ERROR: motivo\"\n\n⚠ Notas\n• Rabby ya tiene esta cartera → solo guarda las direcciones\n• Rabby tiene otra cartera → se detiene, no sobrescribe nada\n• Mantén la hoja privada: las 12 palabras controlan la cartera"
+        }
+      },
+      "cover": "images/rabby-import-wallet-from-12-words-evm-bt-sd7gz.jpg"
     }
   ],
-  "updatedAt": 1796459954663
+  "updatedAt": 1796465536063
 }
