@@ -1,30 +1,5 @@
 {
   "name": "Chợ AirdropLogin",
-  "items": [
-    {
-      "id": "rabby-tao-vi-moi-luu-12-tu-evm-sol-btc-s-8dhbs",
-      "createdDate": 1796386470474,
-      "title": "Rabby - Tạo ví mới + lưu 12 từ (EVM/SOL/BTC/SUI)",
-      "version": "1.0.0",
-      "owner": "AirdropLogin",
-      "description": "Profile có Rabby mới cài (chưa có ví): tạo ví mới bằng chuột/phím thật → đọc 12 từ → ghi vào bảng tính chọn ở Cấu hình Flow › Sheet (mặc định Wallet-test): seed, ví EVM (dùng chung mọi chain Rabby hỗ trợ: Ethereum, BNB, Arbitrum, Base…), Solana (Phantom m/44'/501'/0'/0'), BTC Native SegWit (m/84') + Taproot (m/86'), Sui (m/44'/784'/0'/0'/0'). Rabby chỉ có ví EVM — địa chỉ SOL/BTC/SUI tính ngay trong máy từ 12 từ (nhập 12 từ vào Phantom / ví BTC / Sui Wallet ra đúng địa chỉ này); kiểm chéo: EVM tính lại phải trùng ví Rabby. Profile đã có ví Rabby hoặc bảng đã có 12 từ → dừng, không tạo đè.",
-      "changelog": "",
-      "icon": "🪂",
-      "categories": [
-        "airdrop",
-        "wallet"
-      ],
-      "releaseDate": 1796386470474,
-      "workflowIds": [
-        "QlIinEcChZWoShTR"
-      ],
-      "flows": 1,
-      "nodes": 43,
-      "sheets": [
-        "Wallet-test"
-      ],
-      "urlDownload": "flows/rabby-tao-vi-moi-luu-12-tu-evm-sol-btc-s-8dhbs.airdroplogin"
-    }
-  ],
-  "updatedAt": 1796386470474
+  "items": [],
+  "updatedAt": 1796451173855
 }
