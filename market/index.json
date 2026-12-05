@@ -26,10 +26,25 @@
       "i18n": {
         "en": {
           "description": "Creates a new Rabby wallet for each profile and saves the 12 words and wallet addresses to a spreadsheet.\n\n📋 You need\n• A profile with Rabby freshly installed (no wallet yet)\n• A spreadsheet chosen in Flow settings › Sheet\n\n✅ Result\n• The 12 words (seed) of the new wallet\n• EVM address — works on Ethereum, BNB, Arbitrum, Base…\n• Solana, BTC (SegWit + Taproot), Sui addresses — derived from the 12 words\n\n⚠ Notes\n• Profile already has a wallet, or the row already has 12 words → stops, nothing is overwritten\n• Importing the 12 words into Phantom / a BTC wallet / Sui Wallet gives the same addresses as the sheet"
+        },
+        "fil": {
+          "description": "Gumagawa ng bagong Rabby wallet para sa bawat profile at sine-save ang 12 salita at mga wallet address sa spreadsheet.\n\n📋 Kailangan mo\n• Profile na bagong install ang Rabby (wala pang wallet)\n• Spreadsheet na pinili sa Flow settings › Sheet\n\n✅ Resulta\n• Ang 12 salita (seed) ng bagong wallet\n• EVM address — gumagana sa Ethereum, BNB, Arbitrum, Base…\n• Solana, BTC (SegWit + Taproot), Sui address — kinuha mula sa 12 salita\n\n⚠ Paalala\n• May wallet na ang profile, o may 12 salita na ang row → hihinto, walang papalitan\n• Kapag in-import ang 12 salita sa Phantom / BTC wallet / Sui Wallet, pareho ang address sa sheet"
+        },
+        "id": {
+          "description": "Membuat dompet Rabby baru untuk setiap profil dan menyimpan 12 kata serta alamat dompet ke spreadsheet.\n\n📋 Yang perlu disiapkan\n• Profil dengan Rabby yang baru dipasang (belum ada dompet)\n• Spreadsheet yang dipilih di Pengaturan flow › Sheet\n\n✅ Hasil\n• 12 kata (seed) dompet baru\n• Alamat EVM — berlaku di Ethereum, BNB, Arbitrum, Base…\n• Alamat Solana, BTC (SegWit + Taproot), Sui — diturunkan dari 12 kata\n\n⚠ Catatan\n• Profil sudah punya dompet, atau baris sudah berisi 12 kata → berhenti, tidak ada yang ditimpa\n• Mengimpor 12 kata ke Phantom / dompet BTC / Sui Wallet menghasilkan alamat yang sama dengan di sheet"
+        },
+        "zh": {
+          "description": "为每个账户创建新的 Rabby 钱包，并把 12 个助记词和钱包地址保存到表格。\n\n📋 准备工作\n• 刚安装 Rabby 的账户（还没有钱包）\n• 在 流程设置 › Sheet 中选择的表格\n\n✅ 结果\n• 新钱包的 12 个助记词（seed）\n• EVM 地址 — 通用于 Ethereum、BNB、Arbitrum、Base…\n• Solana、BTC（SegWit + Taproot）、Sui 地址 — 由 12 个助记词推导\n\n⚠ 注意\n• 账户已有钱包，或该行已有 12 个助记词 → 停止，不覆盖任何内容\n• 把 12 个助记词导入 Phantom / BTC 钱包 / Sui Wallet，得到的地址与表格一致"
+        },
+        "ja": {
+          "description": "プロファイルごとに新しい Rabby ウォレットを作成し、12単語とウォレットアドレスをスプレッドシートに保存します。\n\n📋 準備するもの\n• Rabby をインストールしたばかりのプロファイル（ウォレット未作成）\n• フロー設定 › Sheet で選んだスプレッドシート\n\n✅ 結果\n• 新しいウォレットの12単語（seed）\n• EVM アドレス — Ethereum、BNB、Arbitrum、Base などで共通\n• Solana、BTC（SegWit + Taproot）、Sui アドレス — 12単語から算出\n\n⚠ 注意\n• プロファイルにウォレットがある、または行に12単語がある → 停止、上書きしません\n• 12単語を Phantom／BTC ウォレット／Sui Wallet にインポートするとシートと同じアドレスになります"
+        },
+        "es": {
+          "description": "Crea una nueva cartera Rabby para cada perfil y guarda las 12 palabras y las direcciones en una hoja de cálculo.\n\n📋 Necesitas\n• Un perfil con Rabby recién instalado (sin cartera aún)\n• Una hoja elegida en Ajustes del flujo › Sheet\n\n✅ Resultado\n• Las 12 palabras (seed) de la nueva cartera\n• Dirección EVM — sirve en Ethereum, BNB, Arbitrum, Base…\n• Direcciones de Solana, BTC (SegWit + Taproot) y Sui — derivadas de las 12 palabras\n\n⚠ Notas\n• El perfil ya tiene cartera, o la fila ya tiene 12 palabras → se detiene, no se sobrescribe nada\n• Al importar las 12 palabras en Phantom / una cartera BTC / Sui Wallet salen las mismas direcciones que en la hoja"
         }
       },
       "cover": "images/rabby-create-a-new-wallet-save-the-12-wo-s4kb0.png"
     }
   ],
-  "updatedAt": 1796453514177
+  "updatedAt": 1796454926657
 }
