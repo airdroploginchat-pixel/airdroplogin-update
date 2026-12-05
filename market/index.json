@@ -44,7 +44,32 @@
         }
       },
       "cover": "images/rabby-create-a-new-wallet-save-the-12-wo-s4kb0.png"
+    },
+    {
+      "id": "x-twitter-login-with-without-2fa-export--ptmom",
+      "createdDate": 1796459954659,
+      "title": "X (Twitter) - Login (with / without 2FA) + export cookies",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "Logs in to X (Twitter) with a real mouse and keyboard, with or without 2FA, then saves the cookies to your spreadsheet.\n\n📋 You need\n• A sheet with one row per profile: Name or ID, User, Pass\n• 2FA column: the 2FA secret key (empty if the account has no 2FA)\n• Email column (optional): used if X asks to verify\n• One proxy per profile\n\n✅ Result\n• After login: closes X pop-ups, browses the feed ~30s so the profile keeps the session\n• Cookie: all x.com cookies on one line (name=value; …)\n• auth_token: the auth_token cookie alone\n• Status: \"OK: logged in @name\" or \"ERROR: reason\"\n\n⚠ Notes\n• Already logged in → only exports the cookies\n• X blocks the login → new tab and retry, up to 4 times\n• Code sent to email or captcha → log in by hand once\n• Keep the sheet private: cookies log in without a password",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "social"
+      ],
+      "releaseDate": 1796459954659,
+      "workflowIds": [
+        "InQzM6EbpQqDVTq1"
+      ],
+      "flows": 1,
+      "nodes": 64,
+      "sheets": [
+        "Twitter-test"
+      ],
+      "urlDownload": "flows/x-twitter-login-with-without-2fa-export--ptmom.airdroplogin",
+      "i18n": {},
+      "cover": "images/x-twitter-login-with-without-2fa-export--ptmom.png"
     }
   ],
-  "updatedAt": 1796454926657
+  "updatedAt": 1796459954663
 }
