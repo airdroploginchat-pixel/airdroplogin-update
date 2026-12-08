@@ -274,7 +274,7 @@
       "id": "discord-leave-all-servers-turn-off-email-vthxw",
       "createdDate": 1796713415053,
       "title": "Discord - Leave all servers + turn off email notifications",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "owner": "AirdropLogin",
       "description": "For each profile already logged in to Discord: leaves every server and turns off all email notifications.\n\n📋 You need\n• Profiles already logged in to Discord in the browser\n• A sheet with Name + ID (one row per profile)\n\n✅ Result\n• The account is in no servers except the ones it owns or you keep\n• All Discord email notifications are off\n• Status: \"OK: left N servers…\" or \"ERROR: reason\"\n\n⚠ Notes\n• Leaving is permanent: you need a new invite to join again\n• Servers you own are never left or deleted\n• Put servers to keep in \"Servers to keep\"",
       "changelog": "",
@@ -282,12 +282,12 @@
       "categories": [
         "social"
       ],
-      "releaseDate": 1796713415053,
+      "releaseDate": 1796713839197,
       "workflowIds": [
         "3dJ9fVxW0_P5wK2H"
       ],
       "flows": 1,
-      "nodes": 27,
+      "nodes": 33,
       "sheets": [
         "Discord-Leave"
       ],
@@ -321,5 +321,5 @@
       "cover": "images/discord-leave-all-servers-turn-off-email-vthxw.webp"
     }
   ],
-  "updatedAt": 1796713415057
+  "updatedAt": 1796713839199
 }
