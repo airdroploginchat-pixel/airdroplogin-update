@@ -269,7 +269,57 @@
         }
       },
       "cover": "images/rocx-testnet-daily-missions-rabby-zufhx.jpg"
+    },
+    {
+      "id": "discord-leave-all-servers-turn-off-email-vthxw",
+      "createdDate": 1796713415053,
+      "title": "Discord - Leave all servers + turn off email notifications",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "For each profile already logged in to Discord: leaves every server and turns off all email notifications.\n\n📋 You need\n• Profiles already logged in to Discord in the browser\n• A sheet with Name + ID (one row per profile)\n\n✅ Result\n• The account is in no servers except the ones it owns or you keep\n• All Discord email notifications are off\n• Status: \"OK: left N servers…\" or \"ERROR: reason\"\n\n⚠ Notes\n• Leaving is permanent: you need a new invite to join again\n• Servers you own are never left or deleted\n• Put servers to keep in \"Servers to keep\"",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "social"
+      ],
+      "releaseDate": 1796713415053,
+      "workflowIds": [
+        "3dJ9fVxW0_P5wK2H"
+      ],
+      "flows": 1,
+      "nodes": 27,
+      "sheets": [
+        "Discord-Leave"
+      ],
+      "urlDownload": "flows/discord-leave-all-servers-turn-off-email-vthxw.airdroplogin",
+      "i18n": {
+        "vi": {
+          "title": "Discord - Thoát tất cả server + tắt thông báo email",
+          "description": "Với mỗi profile đã đăng nhập Discord: thoát khỏi mọi server và tắt toàn bộ thông báo gửi về email.\n\n📋 Cần có\n• Profile đã đăng nhập Discord trong trình duyệt\n• Bảng có Name + ID (mỗi profile 1 dòng)\n\n✅ Kết quả\n• Acc không còn ở server nào, trừ server mình sở hữu hoặc server giữ lại\n• Tắt hết thông báo email của Discord\n• Status: \"OK: left N servers…\" hoặc \"ERROR: lý do\"\n\n⚠ Lưu ý\n• Thoát là vĩnh viễn: muốn vào lại phải có link mời mới\n• Server mình sở hữu không bao giờ bị thoát hay xoá\n• Server muốn giữ thì ghi vào ô \"Server giữ lại\""
+        },
+        "fil": {
+          "title": "Discord - Umalis sa lahat ng server + i-off ang email notification",
+          "description": "Para sa bawat profile na naka-login sa Discord: umaalis sa lahat ng server at ini-off ang lahat ng email notification.\n\n📋 Kailangan mo\n• Mga profile na naka-login na sa Discord sa browser\n• Sheet na may Name + ID (isang row bawat profile)\n\n✅ Resulta\n• Wala na ang account sa anumang server maliban sa sarili nito o sa mga itinabi mo\n• Naka-off ang lahat ng email notification ng Discord\n• Status: \"OK: left N servers…\" o \"ERROR: dahilan\"\n\n⚠ Paalala\n• Permanente ang pag-alis: kailangan ng bagong invite para bumalik\n• Hindi kailanman aalisan o buburahin ang sariling server\n• Ilagay ang mga server na itatabi sa \"Servers to keep\""
+        },
+        "id": {
+          "title": "Discord - Keluar dari semua server + matikan notifikasi email",
+          "description": "Untuk setiap profil yang sudah login ke Discord: keluar dari semua server dan mematikan semua notifikasi email.\n\n📋 Yang dibutuhkan\n• Profil sudah login ke Discord di browser\n• Sheet dengan Name + ID (satu baris per profil)\n\n✅ Hasil\n• Akun tidak ada di server mana pun kecuali milik sendiri atau yang Anda simpan\n• Semua notifikasi email Discord mati\n• Status: \"OK: left N servers…\" atau \"ERROR: alasan\"\n\n⚠ Catatan\n• Keluar bersifat permanen: perlu undangan baru untuk masuk lagi\n• Server milik sendiri tidak pernah ditinggalkan atau dihapus\n• Isi server yang ingin disimpan di \"Servers to keep\""
+        },
+        "zh": {
+          "title": "Discord - 退出所有服务器 + 关闭邮件通知",
+          "description": "对每个已登录 Discord 的配置文件：退出所有服务器，并关闭所有邮件通知。\n\n📋 你需要\n• 配置文件已在浏览器中登录 Discord\n• 包含 Name + ID 的表格（每个配置文件一行）\n\n✅ 结果\n• 账号不再在任何服务器中（自己拥有的或你保留的除外）\n• Discord 所有邮件通知已关闭\n• Status：\"OK: left N servers…\" 或 \"ERROR: 原因\"\n\n⚠ 注意\n• 退出是永久的：重新加入需要新邀请\n• 自己拥有的服务器绝不会退出或删除\n• 要保留的服务器填在 \"Servers to keep\""
+        },
+        "ja": {
+          "title": "Discord - 全サーバーから抜ける + メール通知オフ",
+          "description": "Discord にログイン済みの各プロファイルで、すべてのサーバーから抜け、メール通知をすべてオフにします。\n\n📋 必要なもの\n• ブラウザで Discord にログイン済みのプロファイル\n• Name + ID のあるシート（プロファイルごとに 1 行）\n\n✅ 結果\n• 自分が所有するサーバーと残すサーバー以外からすべて抜ける\n• Discord のメール通知がすべてオフ\n• Status：「OK: left N servers…」または「ERROR: 理由」\n\n⚠ 注意\n• 退出は元に戻せません：再参加には新しい招待が必要\n• 自分が所有するサーバーは抜けも削除もしません\n• 残したいサーバーは「Servers to keep」に入力"
+        },
+        "es": {
+          "title": "Discord - Salir de todos los servidores + desactivar notificaciones por correo",
+          "description": "Para cada perfil con sesión en Discord: sale de todos los servidores y desactiva todas las notificaciones por correo.\n\n📋 Necesitas\n• Perfiles con sesión iniciada en Discord en el navegador\n• Una hoja con Name + ID (una fila por perfil)\n\n✅ Resultado\n• La cuenta no queda en ningún servidor salvo los suyos o los que conserves\n• Todas las notificaciones por correo de Discord desactivadas\n• Status: \"OK: left N servers…\" o \"ERROR: motivo\"\n\n⚠ Notas\n• Salir es permanente: necesitas una nueva invitación para volver\n• Nunca sale ni borra servidores propios\n• Pon los servidores a conservar en \"Servers to keep\""
+        }
+      },
+      "cover": "images/discord-leave-all-servers-turn-off-email-vthxw.webp"
     }
   ],
-  "updatedAt": 1796709075458
+  "updatedAt": 1796713415057
 }
