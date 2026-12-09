@@ -224,7 +224,7 @@
       "id": "rocx-testnet-daily-missions-rabby-zufhx",
       "createdDate": 1796643080129,
       "title": "RocX Testnet - Daily missions (Rabby)",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "owner": "AirdropLogin",
       "description": "Signs in to RocX with Rabby, links X, registers the ref code, then does the daily check-in and the free missions.\n\n📋 You need\n• Rabby wallet in the profile (password in settings)\n• X logged in in the profile\n• RocX sheet: Name, ID, Ref used (parent code)\n• Social link columns (TikTok, Twitch, Threads, Instagram, Telegram, Reddit, Facebook): optional\n\n✅ Result\n• Wallet, own Ref code + link, AE balance\n• Social links saved on RocX My page\n• Tasks: follow / check-in / Telegram status\n• Status: \"OK: …\" or \"ERROR: reason\"\n\n⚠ Notes\n• Ref code is permanent: run parents before children\n• Follows @RocX_official for real, slowly with the real mouse (unlocks every mission)\n• Daily: check-in, 1 USDC deposit, 5 Helpful evaluations, USDC faucet, borrow + repay, swap and bridge\n• PoA link and the weekly X post are not done (they need your own X posts)",
       "changelog": "",
@@ -232,12 +232,12 @@
       "categories": [
         "airdrop"
       ],
-      "releaseDate": 1796720078428,
+      "releaseDate": 1796784362978,
       "workflowIds": [
         "otyl22fwLfb_q5tK"
       ],
       "flows": 1,
-      "nodes": 55,
+      "nodes": 58,
       "sheets": [
         "RocX"
       ],
@@ -321,5 +321,5 @@
       "cover": "images/discord-leave-all-servers-turn-off-email-vthxw.webp"
     }
   ],
-  "updatedAt": 1796720078431
+  "updatedAt": 1796784362982
 }
