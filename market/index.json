@@ -319,7 +319,57 @@
         }
       },
       "cover": "images/discord-leave-all-servers-turn-off-email-vthxw.webp"
+    },
+    {
+      "id": "x-check-account-in-profile-live-locked-c-alaeh",
+      "createdDate": 1796958740633,
+      "title": "X - Check account in profile (Live / Locked captcha / Suspended)",
+      "version": "1.0.0",
+      "owner": "AirdropLogin",
+      "description": "Opens X in each profile, logged in, and records what X really shows the account: live, locked behind a captcha, suspended, limited or logged out.\n\n📋 You need\n• Profiles logged in to X\n• A sheet with Name + ID (one row per profile)\n\n✅ Result\n• X status column: LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status: \"OK: LIVE @name\" or \"ERROR: reason\"\n\n⚠ Notes\n• Only looks — never clicks, never solves the captcha\n• Finds captcha locks that the public Check X page cannot see\n• ERROR \"page did not load\" = proxy problem, re-run later",
+      "changelog": "",
+      "icon": "🪂",
+      "categories": [
+        "social"
+      ],
+      "releaseDate": 1796958740633,
+      "workflowIds": [
+        "Zdfl1H_KVqg542ls"
+      ],
+      "flows": 1,
+      "nodes": 22,
+      "sheets": [
+        "X-Check"
+      ],
+      "urlDownload": "flows/x-check-account-in-profile-live-locked-c-alaeh.airdroplogin",
+      "i18n": {
+        "vi": {
+          "title": "X - Kiểm tài khoản trong profile (Live / Khoá captcha / Suspended)",
+          "description": "Mở X trong từng profile (đã đăng nhập) và ghi lại X thật sự hiện gì cho acc: sống, bị khoá đòi captcha, suspended, bị hạn chế hay đã đăng xuất.\n\n📋 Cần có\n• Profile đã đăng nhập X\n• Bảng có Name + ID (mỗi profile 1 dòng)\n\n✅ Kết quả\n• Cột X status: LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status: \"OK: LIVE @tên\" hoặc \"ERROR: lý do\"\n\n⚠ Lưu ý\n• Chỉ xem — không bấm gì, không giải captcha\n• Bắt được acc khoá captcha mà trang Check X công khai không thấy\n• ERROR \"page did not load\" = lỗi proxy, chạy lại sau"
+        },
+        "fil": {
+          "title": "X - Suriin ang account sa profile (Live / Locked captcha / Suspended)",
+          "description": "Binubuksan ang X sa bawat profile (naka-login) at itinatala kung ano talaga ang ipinapakita ng X: live, naka-lock sa captcha, suspended, limitado o naka-logout.\n\n📋 Kailangan mo\n• Mga profile na naka-login sa X\n• Sheet na may Name + ID (isang row bawat profile)\n\n✅ Resulta\n• Column na X status: LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status: \"OK: LIVE @name\" o \"ERROR: dahilan\"\n\n⚠ Paalala\n• Tumitingin lang — walang kini-click, hindi sinasagot ang captcha\n• Nakikita ang captcha lock na hindi makita ng public na Check X page\n• ERROR \"page did not load\" = problema sa proxy, ulitin mamaya"
+        },
+        "id": {
+          "title": "X - Cek akun di profil (Live / Terkunci captcha / Suspended)",
+          "description": "Membuka X di setiap profil (sudah login) dan mencatat apa yang benar-benar ditampilkan X: aktif, terkunci captcha, suspended, dibatasi atau logout.\n\n📋 Yang dibutuhkan\n• Profil sudah login ke X\n• Sheet dengan Name + ID (satu baris per profil)\n\n✅ Hasil\n• Kolom X status: LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status: \"OK: LIVE @nama\" atau \"ERROR: alasan\"\n\n⚠ Catatan\n• Hanya melihat — tidak mengklik, tidak menyelesaikan captcha\n• Menemukan kunci captcha yang tidak terlihat oleh halaman Check X publik\n• ERROR \"page did not load\" = masalah proxy, jalankan lagi nanti"
+        },
+        "zh": {
+          "title": "X - 在配置文件中检查账号（正常 / 验证码锁定 / 封禁）",
+          "description": "在每个已登录的配置文件中打开 X，记录 X 实际对账号显示的状态：正常、验证码锁定、封禁、受限或已登出。\n\n📋 你需要\n• 已登录 X 的配置文件\n• 包含 Name + ID 的表格（每个配置文件一行）\n\n✅ 结果\n• X status 列：LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status：\"OK: LIVE @名字\" 或 \"ERROR: 原因\"\n\n⚠ 注意\n• 只查看——不点击，不解验证码\n• 能发现公开 Check X 页面看不到的验证码锁定\n• ERROR \"page did not load\" = 代理问题，稍后重跑"
+        },
+        "ja": {
+          "title": "X - プロファイル内でアカウント確認（正常 / キャプチャでロック / 凍結）",
+          "description": "ログイン済みの各プロファイルで X を開き、X が実際にアカウントに表示する状態（正常・キャプチャでロック・凍結・制限・ログアウト）を記録します。\n\n📋 必要なもの\n• X にログイン済みのプロファイル\n• Name + ID のあるシート（プロファイルごとに 1 行）\n\n✅ 結果\n• X status 列：LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status：「OK: LIVE @名前」または「ERROR: 理由」\n\n⚠ 注意\n• 見るだけ — クリックもキャプチャ解決もしません\n• 公開の Check X ページでは見えないキャプチャロックを検出\n• ERROR「page did not load」= プロキシの問題、後で再実行"
+        },
+        "es": {
+          "title": "X - Comprobar la cuenta en el perfil (Activa / Bloqueada con captcha / Suspendida)",
+          "description": "Abre X en cada perfil con sesión iniciada y anota lo que X muestra realmente a la cuenta: activa, bloqueada con captcha, suspendida, limitada o sin sesión.\n\n📋 Necesitas\n• Perfiles con sesión iniciada en X\n• Una hoja con Name + ID (una fila por perfil)\n\n✅ Resultado\n• Columna X status: LIVE / LOCKED / SUSPENDED / LIMITED / LOGGED OUT / ERROR\n• Status: \"OK: LIVE @nombre\" o \"ERROR: motivo\"\n\n⚠ Notas\n• Solo mira: no hace clic ni resuelve el captcha\n• Detecta bloqueos con captcha que la página pública Check X no ve\n• ERROR \"page did not load\" = problema de proxy, vuelve a ejecutar más tarde"
+        }
+      },
+      "cover": "images/x-check-account-in-profile-live-locked-c-alaeh.webp"
     }
   ],
-  "updatedAt": 1796784362982
+  "updatedAt": 1796958740639
 }
